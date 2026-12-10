@@ -1,0 +1,16 @@
+               <button class="seta direita" onclick="mover(1)"></button>
+                              </div>
+                              <div class="carrossel">
+
+                                <div class="imagens">
+                                  <img id="img1" src="mine.png.">
+                                  <img id="img2" src="pragmata.png.">
+                                  <img id="img3" src="gtavi.png.">
+                                </div>
+                              
+                                <div class="setas">
+                                  <a href="mine.png" width="100">1</a>
+                                  <a href="pragmata.png">2</a>
+                                  <a href="gtavi.png">3</a>
+                                </div>
+                              </div>   
